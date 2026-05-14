@@ -1,0 +1,11 @@
+search_task:
+  description: "Find 3 flights and 2 bus routes for {date}. Include travel time."
+  agent: research_specialist
+
+audit_task:
+  description: "Evaluate findings. Assign a 'Safety Grade' (A-F) based on current data."
+  agent: safety_auditor
+
+final_report_task:
+  description: "Synthesize findings into a founder-level comparison table."
+  agent: concierge
